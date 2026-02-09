@@ -21,6 +21,9 @@ public class BankApplication
 			System.out.println("Press  :  	4	to	WITHDRAWL MONEY ");
 			System.out.println("Press  :  	5	to 	SHOW BALANCE ");
 			System.out.println("Press  :  	6	to 	Update Mobile Number ");
+			System.out.println("Press  :  	7	to 	Update Address ");
+			System.out.println("Press  :  	8	to 	Exit.... ");
+
 
 			
 			int ch=sc.nextInt();
@@ -40,6 +43,8 @@ public class BankApplication
 			case 6 : r.UpdateMobieNumber();
 				break;
 			case 7 : r.updateAddress();
+				break;
+			case 8 : System.exit(ch);
 				break;
 			default:
 				break;
